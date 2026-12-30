@@ -1,0 +1,7 @@
+target/
+uploads/
+*.zip
+.cargo/
+vanity-local/
+vanity-keys/
+vanity-patterns.txt
