@@ -17,7 +17,7 @@ pub fn render(document: &Document, color: bool) -> String {
     let mut in_list = false;
     for block in &document.blocks {
         let is_item = matches!(block, Block::ListItem { .. });
-        if !out.text.is_empty() && !(in_list && is_item) {
+        if !(out.text.is_empty() || (in_list && is_item)) {
             out.text.push('\n');
         }
         in_list = is_item;
