@@ -93,9 +93,9 @@ Wi-Fi network. The firewall must allow UDP 7777 and 5353, and TCP 7777:
 
 | Message | What to check |
 |---|---|
-| `узел не найден` | different networks, guest Wi-Fi, firewall, phone screen off; try with `HOST:PORT` |
-| `нет локальной сети` | Wi-Fi is off, only mobile internet is available |
-| `автопоиск не работает` | port 5353 is taken by another program; the node is reachable via `HOST:PORT` |
+| `node not found` | different networks, guest Wi-Fi, firewall, phone screen off; try with `HOST:PORT` |
+| `no local network` | Wi-Fi is off, only mobile internet is available |
+| `autodiscovery doesn't work` | port 5353 is taken by another program; the node is reachable via `HOST:PORT` |
 | `host name not found` | a typo in the name, no internet, or the tunnel already closed |
 | `connection refused` | the node is not running, or the port is wrong |
 | `handshake took longer than 10 s` | firewall, guest Wi-Fi, or a different network |
