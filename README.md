@@ -8,6 +8,8 @@ This is our New Year's gift to people: an open specification and a free implemen
 
 Requires Rust 1.89 or newer. The `zero-node` utility publishes pages and files, serves them, and downloads them from other nodes verifying signatures and the Merkle tree.
 
+> **Status (0.1.0):** a LAN-first release. Signed pages/files, chunk transfer, mDNS discovery and subscriptions work today. DHT-based global addressing, NAT traversal, relay and mesh/BLE transport are specified in `SPEC.md` and in development — they are not part of the 0.1.0 experience, so today you reach a node by local discovery or an explicit `HOST:PORT`. See `zero-proto-audit.md` for the honest gap list and `ROADMAP-v2.md` for plans.
+
 | Command | What it does |
 |---|---|
 | `publish FILE [PATH]` | publishes a file; without a path it is the home page |
