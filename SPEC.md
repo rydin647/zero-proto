@@ -5,6 +5,8 @@
 - **Editors:** rydin647 (https://github.com/rydin647)
 - **Intended category:** Standards Track (informational)
 - **Version:** v1.0.14 (wire protocol version 0x01)
+- **Document license:** CC BY 4.0 — see `LICENSE-SPEC.md`.
+- **Patent grant:** royalty-free for conforming implementations — see `LICENSE-SPEC.md`.
 
 > **Открытая спецификация — для всех людей.**
 > Copyright (c) 2026 rydin647.
